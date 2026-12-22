@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Library of Yore: a reading tracker for web novels and manga</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free Windows app that keeps your place in every web novel and manga you follow. Read in your browser and your library moves the bookmark for you.">
+<meta name="theme-color" content="#12141a">
+<link rel="canonical" href="https://libraryofyore.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Library of Yore">
+<meta property="og:description" content="Keeps your place in every web novel and manga you follow. Free and open source, for Windows.">
+<meta property="og:url" content="https://libraryofyore.github.io/">
+<meta property="og:image" content="https://libraryofyore.github.io/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="fonts/eb-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="brand" href="./"><img src="assets/mark.png" width="54" height="44" alt=""><span>Library of Yore</span></a>
+  <nav aria-label="Main">
+    <a class="wide" href="#features">What it does</a>
+    <a class="wide" href="#sites">Supported sites</a>
+    <a href="#setup">Set up</a>
+    <a href="https://github.com/NurAbir/Library-of-Yore">GitHub</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero wrap">
+  <div class="pitch">
+    <h1><span>You were on chapter&nbsp;755.</span> <span>Or was it&nbsp;775?</span></h1>
+    <p class="lead">Library of Yore keeps your place in every web novel and manga you follow. You read in your browser, and the app on your PC moves the bookmark.</p>
+    <p class="actions">
+      <a class="button" data-asset="app" href="https://github.com/NurAbir/Library-of-Yore/releases/latest">Download for Windows</a>
+      <a class="quiet" href="#setup">See how to set it up</a>
+    </p>
+    <p class="small">Version <span data-version>2.4.0</span>. Free and open source, for Windows 10 and 11.</p>
+  </div>
+
+  <div class="demo" id="demo">
+    <article class="reader" aria-label="A sample chapter on a reading site">
+      <p class="address">your-reading-site/hound/<span id="slug">chapter-11</span></p>
+      <div class="page">
+        <i class="ribbon" id="ribbon" aria-hidden="true"></i>
+        <h2 id="ch-title">The Man on the Tor</h2>
+        <p id="ch-text">The extract from my private diary which forms the last chapter has brought my narrative up to the eighteenth of October, a time when these strange events began to move swiftly towards their terrible conclusion.</p>
+      </div>
+      <button type="button" id="next">Next chapter</button>
+    </article>
+
+    <div class="card" aria-label="The same title in Library of Yore">
+      <img src="assets/cover-hound.webp" width="188" height="236" alt="The 1902 first edition cover of The Hound of the Baskervilles: a black hound on a hill, in gold on red cloth">
+      <p class="card-title">The Hound of the Baskervilles</p>
+      <p class="card-row"><span class="badge">ONGOING</span><span class="count" id="count" aria-live="polite">Ch 11 / 15</span></p>
+      <div class="bar"><i id="bar"></i></div>
+      <p class="card-note" id="note">4 chapters behind</p>
+    </div>
+  </div>
+</section>
+
+<section class="shelf">
+  <div class="wrap">
+    <h2>Everything you’re reading, on one shelf</h2>
+    <p class="intro">Paste a link and the app fills in the title, author, cover, synopsis and latest chapter. From then on it mostly looks after itself.</p>
+    <figure>
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/app-phone.webp" width="454" height="782">
+        <img src="assets/app-small.webp" srcset="assets/app-small.webp 1280w, assets/app.webp 1920w" sizes="(max-width: 1240px) 94vw, 1180px" width="1280" height="688" loading="lazy" alt="The Library of Yore window: a grid of web novels, among them Lord of the Mysteries, Release that Witch and Nano Machine, each with its status, current chapter, latest chapter and progress bar, beside search, filter and sort controls.">
+      </picture>
+      <figcaption>The real app, with 214 novels on the shelf. Covers belong to their authors and publishers.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap features" id="features">
+  <h2>The small things it takes care of</h2>
+  <dl>
+    <div>
+      <dt>It checks for new chapters</dt>
+      <dd>Titles from supported sites are looked up when the app opens and every 6 hours while it runs. Anything with news gets a gold Updated badge.</dd>
+    </div>
+    <div>
+      <dt>Chapter 2.5 counts as a chapter</dt>
+      <dd>Side stories, gaps, chapter 0 and paid chapters are counted the way the site counts them. The +1 button goes to the chapter that really comes next.</dd>
+    </div>
+    <div>
+      <dt>The novel and the manhwa stay apart</dt>
+      <dd>You can be on chapter 400 of Omniscient Reader’s Viewpoint as a novel and chapter 90 as a manhwa. They are two entries, and neither ever touches the other.</dd>
+    </div>
+    <div>
+      <dt>Your old list comes with you</dt>
+      <dd>Bring in an export from NovelPhoenix, MangaFire or MyAnimeList, or any CSV with a title column. You see what will be added before it is.</dd>
+    </div>
+    <div>
+      <dt>Closing the window doesn’t stop it</dt>
+      <dd>It moves to the system tray and keeps listening for the extension. When you want it gone, right-click the tray icon and choose Quit.</dd>
+    </div>
+    <div>
+      <dt>Your library stays yours</dt>
+      <dd>No account and no server. It’s one file and a folder of covers on your own PC, and the app keeps the newest seven daily backups.</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="sites" id="sites">
+  <div class="wrap">
+    <h2>Where it can follow you</h2>
+    <p class="intro">On all six sites the extension records the chapter you’re on, and the app checks for new ones by itself.</p>
+    <table>
+      <thead><tr><th scope="col">Site</th><th scope="col">What you read there</th><th scope="col">Knows every chapter</th><th scope="col">Imports the site’s own list</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Novelfire</th><td>Novels</td><td>Yes</td><td>Should work, not confirmed</td></tr>
+        <tr><th scope="row">NovelPhoenix</th><td>Novels</td><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Wuxiaworld</th><td>Novels</td><td>Yes</td><td>The site has no export</td></tr>
+        <tr><th scope="row">FreeWebNovel</th><td>Novels</td><td>Yes</td><td>The site has no export</td></tr>
+        <tr><th scope="row">Flame Comics</th><td>Novels and manga</td><td>Yes</td><td>Not known</td></tr>
+        <tr><th scope="row">MangaFire</th><td>Manga</td><td>Latest chapter only</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+    <p class="after">Reading somewhere else? Add the title by hand and press +1 as you go.</p>
+  </div>
+</section>
+
+<section class="wrap setup" id="setup">
+  <h2>Set it up once</h2>
+  <ol>
+    <li>
+      <h3>Get the app</h3>
+      <p>The portable version is a single file. Put it anywhere and open it. If you’d rather have a Start Menu shortcut, take the installer.</p>
+      <p class="actions">
+        <a class="button" data-asset="app" href="https://github.com/NurAbir/Library-of-Yore/releases/latest">Download the portable app</a>
+        <a class="quiet" data-asset="setup" href="https://github.com/NurAbir/Library-of-Yore/releases/latest">Download the installer</a>
+      </p>
+    </li>
+    <li>
+      <h3>Add the browser extension</h3>
+      <p>Unzip it, then open <code>chrome://extensions</code> in Chrome or Brave, or <code>edge://extensions</code> in Edge. Turn on Developer mode, click “Load unpacked” and pick the unzipped folder.</p>
+      <p>Click its icon while the app is running. A green dot means the two have found each other. Then <strong>turn on Auto-sync progress in the extension’s settings</strong>, because it starts switched off.</p>
+      <p class="actions"><a class="button" data-asset="extension" href="https://github.com/NurAbir/Library-of-Yore/releases/latest">Download the extension</a></p>
+      <p class="small">It runs in Firefox too, but only as a temporary add-on that you load again after each restart.</p>
+    </li>
+    <li>
+      <h3>Put something on the shelf</h3>
+      <p>Click “Add Novel” and paste the link to a series. If you’re already on its page, use “Add to Library” in the extension. For a whole list at once, choose File, then Import Library.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="wrap questions">
+  <h2>Before you download</h2>
+  <div>
+    <details>
+      <summary>Is it really free?</summary>
+      <p>Yes. It’s open source under the MIT licence, so you can read the code, change it and share it.</p>
+    </details>
+    <details>
+      <summary>Does anything leave my PC?</summary>
+      <p>Your library doesn’t. The app goes online to read pages and covers from the sites you track, and to ask GitHub once a day whether there’s a newer version. You can turn that last one off in the Help menu.</p>
+    </details>
+    <details>
+      <summary>Do I need the extension?</summary>
+      <p>No. Without it you press +1 when you finish a chapter, and the app still checks for new ones.</p>
+    </details>
+    <details>
+      <summary>Does it download chapters?</summary>
+      <p>No. It remembers where you are. The reading happens on the site.</p>
+    </details>
+    <details>
+      <summary>Is there a Mac, Linux or phone version?</summary>
+      <p>Not at the moment. It’s built for Windows 10 and 11.</p>
+    </details>
+    <details>
+      <summary>My chapter isn’t updating. What now?</summary>
+      <p>Check that the app is running in the tray, that Auto-sync is on, and that the entry’s link is from the site you’re reading on. The <a href="https://github.com/NurAbir/Library-of-Yore/blob/main/USER_MANUAL.md">user manual</a> covers the rest, and you can <a href="https://github.com/NurAbir/Library-of-Yore/issues">report a problem</a> on GitHub.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="brand"><img src="assets/mark.png" width="54" height="44" alt=""><span>Library of Yore</span></p>
+    <nav aria-label="Project">
+      <a href="https://github.com/NurAbir/Library-of-Yore">Source code</a>
+      <a href="https://github.com/NurAbir/Library-of-Yore/blob/main/USER_MANUAL.md">User manual</a>
+      <a href="https://github.com/NurAbir/Library-of-Yore/blob/main/CHANGELOG.md">What’s changed</a>
+      <a href="https://github.com/NurAbir/Library-of-Yore/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/NurAbir/Library-of-Yore/issues">Report a problem</a>
+    </nav>
+    <p class="small">MIT licence, Library of Yore contributors. Not connected with the reading sites, authors or publishers named here.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

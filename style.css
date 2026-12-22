@@ -1,0 +1,172 @@
+@font-face { font-family: "EB Garamond"; font-weight: 400; src: url("fonts/eb-garamond-400.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "EB Garamond"; font-weight: 500; src: url("fonts/eb-garamond-500.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; font-weight: 400; src: url("fonts/alegreya-sans-400.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; font-weight: 700; src: url("fonts/alegreya-sans-700.woff2") format("woff2"); font-display: swap; }
+
+/* The app's own palette, from ui/theme.py. */
+:root {
+  --base: #12141a;
+  --sunken: #0c0e12;
+  --surface: #1a1d24;
+  --line: #2c313b;
+  --line-strong: #3d4350;
+  --bright: #eef0f3;
+  --text: #a8afbb;
+  --gold: #d8b04a;
+  --gold-hover: #e5c162;
+  --on-gold: #181205;
+  --display: "EB Garamond", Garamond, Georgia, serif;
+  --body: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { margin: 0; background: var(--base); color: var(--text); font: 400 1.1875rem/1.55 var(--body); overflow-x: clip; font-variant-numeric: lining-nums; }
+h1, h2, h3, dt { font-family: var(--display); font-weight: 500; color: var(--bright); margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.875rem, 1.5rem + 4.6vw, 5rem); line-height: 1; letter-spacing: -.022em; }
+h1 span { display: block; text-wrap: wrap; }
+h2 { font-size: clamp(2.125rem, 1.5rem + 2vw, 3.125rem); line-height: 1.08; letter-spacing: -.014em; }
+h3, dt { font-size: 1.75rem; line-height: 1.2; }
+p { margin: 0; text-wrap: pretty; }
+a { color: var(--gold); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+code { font: 400 .92em/1 Consolas, ui-monospace, monospace; color: var(--gold); overflow-wrap: anywhere; }
+strong { color: var(--bright); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.small { font-size: 1.0625rem; color: #949cab; }
+.intro { max-width: 38em; margin-top: 14px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--gold); color: var(--on-gold); padding: 10px 14px; z-index: 9; }
+
+.button { display: inline-block; background: var(--gold); color: var(--on-gold); font-weight: 700; text-decoration: none; padding: 13px 22px 14px; border-radius: 6px; }
+.button:hover { background: var(--gold-hover); }
+.quiet { display: inline-block; padding: 11px 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; }
+
+/* Header */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 22px; }
+.brand { display: flex; align-items: center; gap: 12px; font: 500 1.5rem/1 var(--display); color: var(--gold); text-decoration: none; }
+.top nav { display: flex; gap: 28px; }
+.top nav a { text-decoration: none; padding-block: 10px; white-space: nowrap; }
+.top nav a:hover { text-decoration: underline; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 64px; align-items: center; padding-block: 44px 96px; }
+.lead { font-size: 1.375rem; line-height: 1.45; margin-top: 26px; max-width: 27em; }
+.pitch .actions { margin-top: 32px; }
+.pitch .small { margin-top: 18px; }
+
+.demo { position: relative; padding: 0 84px 44px 0; }
+.reader { position: relative; height: 468px; display: flex; flex-direction: column; background: #20242c; border: 1px solid var(--line-strong); border-radius: 12px; }
+.address { flex: none; font-size: 1rem; line-height: 1.3; color: #949cab; background: var(--surface); padding: 12px 24px; border-bottom: 1px solid var(--line-strong); border-radius: 11px 11px 0 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.page { position: relative; flex: 1; min-height: 0; overflow: hidden; padding: 32px 152px 0 32px; }
+.page h2 { font-size: 2rem; padding-right: 8px; }
+.page p { font: 400 1.3125rem/1.5 var(--display); color: #cfd4dc; margin-top: 16px; }
+.reader button { flex: none; align-self: flex-start; margin: 18px 32px 28px; font: 700 1.125rem/1 var(--body); background: var(--gold); color: var(--on-gold); border: 0; border-radius: 6px; padding: 15px 20px 16px; cursor: pointer; }
+.reader button:hover { background: var(--gold-hover); }
+
+/* The bookmark slips a little further down the page with every chapter. */
+.ribbon { position: absolute; top: -1px; right: 40px; width: 24px; height: 44px; background: linear-gradient(90deg, #b8942f, var(--gold) 30% 70%, #b8942f); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 11px), 0 100%); transition: height .5s cubic-bezier(.3, .9, .4, 1); }
+
+/* The card is drawn the way the app draws it. */
+.card { position: absolute; right: 0; bottom: 0; width: 204px; box-shadow: 0 18px 44px #000a; background: #1a1d24; border: 1px solid #2c313b; border-radius: 12px; padding: 10px; font-family: "Segoe UI", Inter, system-ui, sans-serif; color: #eef0f3; }
+.card img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.card-title { font-weight: 700; font-size: .8125rem; line-height: 1.3; text-align: center; margin-top: 9px; }
+.card-row { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: .75rem; line-height: 1; font-weight: 600; }
+.badge { color: #5aa9e6; background: #5aa9e626; border: 1px solid #5aa9e655; border-radius: 6px; padding: 4px 8px; font-size: .625rem; letter-spacing: .04em; }
+.count { color: #a8afbb; }
+.done .count { color: #5fb87a; }
+.bar { height: 6px; border-radius: 3px; background: #0c0e12; overflow: hidden; margin-top: 10px; }
+.bar i { display: block; height: 100%; width: 73.33%; background: #d8b04a; border-radius: 3px; transition: width .45s ease-out; }
+.card-note { font-size: .75rem; line-height: 1.3; color: #a8afbb; text-align: center; margin: 10px 0 4px; }
+
+/* Screenshot */
+.shelf { background: var(--sunken); padding-block: 88px 80px; }
+figure { margin: 40px 0 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 8px; }
+figcaption { margin-top: 14px; font-size: 1.0625rem; color: #949cab; }
+
+/* Features */
+.features { padding-block: 96px; }
+dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 72px; margin: 36px 0 0; }
+dl div { border-top: 1px solid var(--line); padding: 24px 0 34px; }
+dd { margin: 8px 0 0; max-width: 34em; }
+
+/* Supported sites */
+.sites { background: var(--surface); padding-block: 88px; }
+table { width: 100%; border-collapse: collapse; margin-top: 34px; }
+th, td { text-align: left; padding: 15px 20px 15px 0; border-bottom: 1px solid var(--line-strong); vertical-align: baseline; }
+thead th { font-weight: 700; color: var(--gold); border-bottom: 2px solid var(--gold); }
+tbody th { font: 500 1.5rem/1.2 var(--display); color: var(--bright); }
+.after { margin-top: 26px; }
+
+/* Setup */
+.setup { padding-block: 96px 72px; }
+ol { list-style: none; counter-reset: step; margin: 40px 0 0; padding: 0; }
+li { counter-increment: step; display: grid; grid-template-columns: 110px minmax(0, 40em); padding-bottom: 52px; }
+li::before { content: counter(step); font: 500 5rem/.78 var(--display); color: var(--gold); grid-row: 1 / span 9; }
+li > * { grid-column: 2; }
+li p { margin-top: 10px; }
+li .actions { margin-top: 20px; }
+
+/* Questions */
+.questions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px 64px; padding-bottom: 110px; }
+details { border-top: 1px solid var(--line); }
+details:last-child { border-bottom: 1px solid var(--line); }
+summary { font: 500 1.4375rem/1.25 var(--display); color: var(--bright); padding: 18px 36px 18px 0; cursor: pointer; list-style: none; position: relative; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; position: absolute; right: 8px; top: 50%; width: 10px; height: 10px; border: solid var(--gold); border-width: 0 1.5px 1.5px 0; transform: translateY(-70%) rotate(45deg); }
+details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
+details p { padding: 0 36px 22px 0; max-width: 38em; }
+
+/* Footer */
+footer { background: var(--sunken); padding-block: 48px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 24px 0 20px; }
+footer nav a { padding-block: 8px; }
+
+@media (max-width: 1240px) {
+  .page p { font-size: 1.1875rem; }
+}
+@media (max-width: 1080px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 52px; padding-block: 32px 72px; }
+  .pitch { max-width: 700px; }
+  .demo { max-width: 700px; padding-right: 60px; }
+  .page { padding-right: 180px; }
+  .page p { font-size: 1.3125rem; }
+}
+@media (max-width: 640px) {
+  body { font-size: 1.125rem; }
+  .wide { display: none; }
+  .top { padding-block: 14px; }
+  .top nav { gap: 20px; }
+  .brand { font-size: 1.25rem; gap: 8px; }
+  .top .brand img { width: 42px; height: auto; }
+  .lead { font-size: 1.25rem; margin-top: 20px; }
+  .demo { padding: 0; }
+  .reader { height: auto; }
+  .page { min-height: 330px; padding: 26px 22px 0; }
+  .page h2 { padding-right: 48px; }
+  .page p { font-size: 1.1875rem; }
+  .ribbon { right: 22px; height: 36px; }
+  .reader button { margin: 18px 22px 34px; }
+  .card { position: relative; width: 176px; margin: -14px 14px 0 auto; }
+  .shelf, .sites { padding-block: 64px; }
+  .features, .setup { padding-block: 68px; }
+  .setup { padding-bottom: 32px; }
+  dl { grid-template-columns: minmax(0, 1fr); }
+  li { grid-template-columns: 52px minmax(0, 1fr); }
+  li::before { font-size: 3.25rem; }
+  .questions { grid-template-columns: minmax(0, 1fr); padding-bottom: 72px; }
+  table, tbody, tr, tbody th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { border-top: 1px solid var(--line-strong); padding: 14px 0; }
+  tbody th, td { border: 0; padding: 2px 0; }
+  td:nth-of-type(2)::before { content: "Knows every chapter: "; }
+  td:nth-of-type(3)::before { content: "Imports its list: "; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
