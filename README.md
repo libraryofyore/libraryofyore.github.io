@@ -40,8 +40,8 @@ Then go to http://localhost:8000.
 
 ## Update it
 
-- **New app version:** nothing to do. The version number and download buttons look up the latest release of the app each time the page loads. If GitHub can't be reached, the buttons open the release page.
-- **Release file names:** the buttons look for `LibraryOfYore.exe`, a setup `.exe` and an extension `.zip`. If those names change, update the patterns at the bottom of `script.js`.
+- **New app version:** the download buttons always follow the newest release, so they need no change. The version number updates itself when GitHub answers. It's still worth editing the `2.4.0` in `index.html`, which shows when GitHub doesn't.
+- **Release file names:** keep them as `LibraryOfYore.exe`, `LibraryOfYore_Setup.exe` and `Library.of.Yore.Browser.Extension.zip`. If they change, update the download links in `index.html`.
 - **New screenshot:** replace `app.webp`, `app-small.webp` and `app-phone.webp` in `assets/`, keeping the same names and sizes.
 - **New web address:** change the three `libraryofyore.github.io` links at the top of `index.html`.
 

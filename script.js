@@ -30,8 +30,9 @@
   });
 }
 
-// Point the download buttons at the files of the newest release.
-// If GitHub can't be reached, they keep opening the release page.
+// The download links in index.html already follow the newest release.
+// This fills in the current version number, and corrects a link if a release file was renamed.
+// GitHub limits these lookups per visitor; when one fails, the links still work.
 {
   const kinds = {
     app: /^LibraryOfYore\.exe$/i,
