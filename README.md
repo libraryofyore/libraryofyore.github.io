@@ -1,12 +1,10 @@
 # Library of Yore website
 
-The website for [Library of Yore](https://github.com/NurAbir/Library-of-Yore), a free Windows app that keeps your place in every web novel and manga you follow.
+The website for [Library of Yore](https://github.com/NurAbir/Library-of-Yore), a free app for Windows and Linux that keeps your place in every web novel and manga you follow.
 
 **Visit it:** https://libraryofyore.github.io/
 
-![The Library of Yore app with a shelf of web novels](assets/app.webp)
-
-Looking for the app itself? Get it from the [latest release](https://github.com/NurAbir/Library-of-Yore/releases/latest).
+![The Library of Yore app with a shelf of web novels](assets/app.webp)Looking for the app itself? Get it from the [latest release](https://github.com/NurAbir/Library-of-Yore/releases/latest).
 
 ## What's on the page
 
@@ -40,7 +38,7 @@ Then go to http://localhost:8000.
 
 ## Update it
 
-- **New app version:** the download buttons always follow the newest release, so they need no change. The version number updates itself when GitHub answers. It's still worth editing the `2.4.0` in `index.html`, which shows when GitHub doesn't.
+- **New app version:** the download buttons always follow the newest release, so they need no change. The version number updates itself when GitHub answers. It's still worth editing the `2.5.0` in `index.html`, which shows when GitHub doesn't.
 - **Release file names:** keep them as `LibraryOfYore.exe`, `LibraryOfYore_Setup.exe` and `Library.of.Yore.Browser.Extension.zip`. If they change, update the download links in `index.html`.
 - **New screenshot:** replace `app.webp`, `app-small.webp` and `app-phone.webp` in `assets/`, keeping the same names and sizes.
 - **New web address:** change the three `libraryofyore.github.io` links at the top of `index.html`.
@@ -53,6 +51,7 @@ For the website, open an issue here. For the app or the extension, use the [app'
 
 ## Credits
 
+- Linux support and the option to quit when the window is closed, both new in version 2.5.0 of the app, are by [@Musstavo](https://github.com/Musstavo).
 - Typefaces: [EB Garamond](https://fonts.google.com/specimen/EB+Garamond) and [Alegreya Sans](https://fonts.google.com/specimen/Alegreya+Sans), both under the SIL Open Font License. The licence texts are in `fonts/`.
 - The demo uses *The Hound of the Baskervilles* by Arthur Conan Doyle, with the 1902 first edition cover by Alfred Garth Jones. Both are in the public domain.
 - Covers in the app screenshot belong to their authors and publishers.
