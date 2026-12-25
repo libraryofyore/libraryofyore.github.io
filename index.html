@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Library of Yore: a reading tracker for web novels and manga</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A free app for Windows and Linux that keeps your place in every web novel and manga you follow. Read in your browser and your library moves the bookmark for you.">
+<meta name="description" content="A free app for Windows and Linux that keeps your place in every web novel and manga you follow. Read novels inside the app or in your browser, and your library moves the bookmark for you.">
 <meta name="theme-color" content="#12141a">
 <link rel="canonical" href="https://libraryofyore.github.io/">
 <meta property="og:type" content="website">
@@ -25,6 +25,7 @@
   <a class="brand" href="./"><img src="assets/mark.png" width="54" height="44" alt=""><span>Library of Yore</span></a>
   <nav aria-label="Main">
     <a class="wide" href="#features">What it does</a>
+    <a class="wide" href="#reader">The reader</a>
     <a class="wide" href="#sites">Supported sites</a>
     <a href="#setup">Set up</a>
     <a href="https://github.com/NurAbir/Library-of-Yore">GitHub</a>
@@ -36,12 +37,12 @@
 <section class="hero wrap">
   <div class="pitch">
     <h1><span>You were on chapter&nbsp;755.</span> <span>Or was it&nbsp;775?</span></h1>
-    <p class="lead">Library of Yore keeps your place in every web novel and manga you follow. You read in your browser, and the app on your PC moves the bookmark.</p>
+    <p class="lead">Library of Yore keeps your place in every web novel and manga you follow. Read in your browser or <a href="#reader">right inside the app</a>, and it moves the bookmark for you.</p>
     <p class="actions">
       <a class="button" data-asset="app" href="https://github.com/NurAbir/Library-of-Yore/releases/latest/download/LibraryOfYore.exe">Download for Windows</a>
       <a class="quiet" href="#setup">See how to set it up</a>
     </p>
-    <p class="small">Version <span data-version>2.5.0</span>. Free and open source, for Windows 10 and 11. On Linux, <a href="https://github.com/NurAbir/Library-of-Yore#linux">build it from source</a>.</p>
+    <p class="small">Version <span data-version>3.0.0</span>. Free and open source, for Windows 10 and 11. On Linux, <a href="https://github.com/NurAbir/Library-of-Yore#linux">build it from source</a>.</p>
   </div>
 
   <div class="demo" id="demo">
@@ -109,6 +110,55 @@
   </dl>
 </section>
 
+<section class="inapp" id="reader">
+  <div class="wrap">
+    <h2>Read it without leaving the app</h2>
+    <p class="intro">New in 3.0. Press Read on a novel’s card, and the chapter you’re on opens as clean text. The reader comes with the app, so there’s nothing else to install.</p>
+    <figure>
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/reader-phone.webp" width="900" height="1200">
+        <img src="assets/reader-small.webp" srcset="assets/reader-small.webp 1280w, assets/reader.webp 1920w" sizes="(max-width: 1240px) 94vw, 1180px" width="1280" height="760" loading="lazy" alt="The built-in reader showing chapter 1 of The Hound of the Baskervilles in light text on a dark page. Buttons along the top change the chapter, text size, column width, theme and scrolling, and the chapter number is at the bottom.">
+      </picture>
+      <figcaption>The built-in reader in its Night theme.</figcaption>
+    </figure>
+    <ul class="swatches" aria-label="The reader’s seven themes">
+      <li style="--page:#12141a;--ink:#d5d7db;--head:#d8b04a"><b>Aa</b> Night</li>
+      <li style="--page:#000000;--ink:#b9bdc5;--head:#d8b04a"><b>Aa</b> Black</li>
+      <li style="--page:#2e3440;--ink:#d8dee9;--head:#88c0d0"><b>Aa</b> Nord</li>
+      <li style="--page:#17211b;--ink:#cbd6cb;--head:#8fbf8a"><b>Aa</b> Forest</li>
+      <li style="--page:#1f1a26;--ink:#d8cfe2;--head:#c39ae0"><b>Aa</b> Plum</li>
+      <li style="--page:#f1e7d0;--ink:#45371f;--head:#8a4413"><b>Aa</b> Sepia</li>
+      <li style="--page:#fafaf7;--ink:#2a2a2a;--head:#7a5200"><b>Aa</b> Paper</li>
+    </ul>
+    <dl>
+      <div>
+        <dt>Your progress moves as you read</dt>
+        <dd>Going on to the next chapter updates your place in the library. Look back at an old chapter, or ahead, and your progress stays where it was until you say otherwise.</dd>
+      </div>
+      <div>
+        <dt>It remembers where you stopped</dt>
+        <dd>Leave halfway through a chapter, and it opens at the same spot next time.</dd>
+      </div>
+      <div>
+        <dt>Set the page the way you like it</dt>
+        <dd>Change the text size, the width of the column, the theme and how smoothly it scrolls. Your choices are remembered.</dd>
+      </div>
+      <div>
+        <dt>Hands on the keyboard</dt>
+        <dd><kbd>Alt</kbd> + <kbd>←</kbd> and <kbd>Alt</kbd> + <kbd>→</kbd> change the chapter. <kbd>Ctrl</kbd> + <kbd>−</kbd> and <kbd>Ctrl</kbd> + <kbd>=</kbd> change the text size.</dd>
+      </div>
+      <div>
+        <dt>The site’s own page is one click away</dt>
+        <dd>Turn off Reader mode to see the page as the site made it, or open it in your browser. Block ads is there if you want it, and starts switched off.</dd>
+      </div>
+      <div>
+        <dt>Which novels it opens</dt>
+        <dd>Novelfire, NovelPhoenix and FreeWebNovel open straight at your chapter. On Wuxiaworld and Flame Comics you pick the chapter the first time. It doesn’t open manga.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
 <section class="sites" id="sites">
   <div class="wrap">
     <h2>Where it can follow you</h2>
@@ -133,16 +183,17 @@
   <ol>
     <li>
       <h3>Get the app</h3>
-      <p>The portable version is a single file. Put it anywhere and open it. If you’d rather have a Start Menu shortcut, take the installer.</p>
+      <p>The portable version is a single file. Put it anywhere and open it. The installer adds a Start Menu shortcut, and the installed app opens faster. Both include the reader.</p>
       <p class="actions">
         <a class="button" data-asset="app" href="https://github.com/NurAbir/Library-of-Yore/releases/latest/download/LibraryOfYore.exe">Download the portable app</a>
         <a class="quiet" data-asset="setup" href="https://github.com/NurAbir/Library-of-Yore/releases/latest/download/LibraryOfYore_Setup.exe">Download the installer</a>
       </p>
+      <p class="small">The portable app is about 250 MB and the installer about 170 MB, because the reader needs a browser engine.</p>
       <p class="small">On Linux there’s no ready-made download yet. The <a href="https://github.com/NurAbir/Library-of-Yore#linux">Linux steps</a> show how to run it or build it yourself.</p>
     </li>
     <li>
       <h3>Add the browser extension</h3>
-      <p>Unzip it, then open <code>chrome://extensions</code> in Chrome or Brave, or <code>edge://extensions</code> in Edge. Turn on Developer mode, click “Load unpacked” and pick the unzipped folder.</p>
+      <p>You only need it for reading in your browser. Unzip it, then open <code>chrome://extensions</code> in Chrome or Brave, or <code>edge://extensions</code> in Edge. Turn on Developer mode, click “Load unpacked” and pick the unzipped folder.</p>
       <p>Click its icon while the app is running. A green dot means the two have found each other. Then <strong>turn on Auto-sync progress in the extension’s settings</strong>, because it starts switched off.</p>
       <p class="actions"><a class="button" data-asset="extension" href="https://github.com/NurAbir/Library-of-Yore/releases/latest/download/Library.of.Yore.Browser.Extension.zip">Download the extension</a></p>
       <p class="small">It runs in Firefox too, but only as a temporary add-on that you load again after each restart.</p>
@@ -150,6 +201,7 @@
     <li>
       <h3>Put something on the shelf</h3>
       <p>Click “Add Novel” and paste the link to a series. If you’re already on its page, use “Add to Library” in the extension. For a whole list at once, choose File, then Import Library.</p>
+      <p>To read a novel in the app, press Read on its card.</p>
     </li>
   </ol>
 </section>
@@ -163,15 +215,15 @@
     </details>
     <details>
       <summary>Does anything leave my PC?</summary>
-      <p>Your library doesn’t. The app goes online to read pages and covers from the sites you track, and to ask GitHub once a day whether there’s a newer version. You can turn that last one off in the Help menu.</p>
+      <p>Your library doesn’t. The app goes online to read pages and covers from the sites you track, to open chapters in the reader the way a browser would, and to ask GitHub once a day whether there’s a newer version. You can turn that last one off in the Help menu.</p>
     </details>
     <details>
       <summary>Do I need the extension?</summary>
-      <p>No. Without it you press +1 when you finish a chapter, and the app still checks for new ones.</p>
+      <p>No. The built-in reader keeps your place without it. If you read in your browser without it, you press +1 when you finish a chapter. Either way, the app still checks for new ones.</p>
     </details>
     <details>
       <summary>Does it download chapters?</summary>
-      <p>No. It remembers where you are. The reading happens on the site.</p>
+      <p>No. The reader opens the chapter’s page from the site and shows you its text, so you need to be online. It doesn’t unlock paid chapters.</p>
     </details>
     <details>
       <summary>Is there a Mac, Linux or phone version?</summary>
