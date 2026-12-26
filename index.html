@@ -42,7 +42,7 @@
       <a class="button" data-asset="app" href="https://github.com/NurAbir/Library-of-Yore/releases/latest/download/LibraryOfYore.exe">Download for Windows</a>
       <a class="quiet" href="#setup">See how to set it up</a>
     </p>
-    <p class="small">Version <span data-version>3.0.0</span>. Free and open source, for Windows 10 and 11. On Linux, <a href="https://github.com/NurAbir/Library-of-Yore#linux">build it from source</a>.</p>
+    <p class="small">Version <span data-version>3.1.0</span>. Free and open source, for Windows 10 and 11. On Linux, <a href="https://github.com/NurAbir/Library-of-Yore#linux">build it from source</a>.</p>
   </div>
 
   <div class="demo" id="demo">
@@ -89,7 +89,7 @@
     </div>
     <div>
       <dt>Chapter 2.5 counts as a chapter</dt>
-      <dd>Side stories, gaps, chapter 0 and paid chapters are counted the way the site counts them. The +1 button goes to the chapter that really comes next.</dd>
+      <dd>Side stories, gaps, chapter 0 and paid chapters are counted the way the site counts them. The +1 button goes to the chapter that really comes next. When a novel starts again at 1 in each book, you see Book 3 Ch. 17, not just 17.</dd>
     </div>
     <div>
       <dt>The novel and the manhwa stay apart</dt>
@@ -113,11 +113,11 @@
 <section class="inapp" id="reader">
   <div class="wrap">
     <h2>Read it without leaving the app</h2>
-    <p class="intro">New in 3.0. Press Read on a novel’s card, and the chapter you’re on opens as clean text. The reader comes with the app, so there’s nothing else to install.</p>
+    <p class="intro">Press Read on a novel’s card, and the chapter you’re on fills the screen as clean text. The reader comes with the app, so there’s nothing else to install.</p>
     <figure>
       <picture>
         <source media="(max-width: 640px)" srcset="assets/reader-phone.webp" width="900" height="1200">
-        <img src="assets/reader-small.webp" srcset="assets/reader-small.webp 1280w, assets/reader.webp 1920w" sizes="(max-width: 1240px) 94vw, 1180px" width="1280" height="760" loading="lazy" alt="The built-in reader showing chapter 1 of The Hound of the Baskervilles in light text on a dark page. Buttons along the top change the chapter, text size, column width, theme and scrolling, and the chapter number is at the bottom.">
+        <img src="assets/reader-small.webp" srcset="assets/reader-small.webp 1280w, assets/reader.webp 1920w" sizes="(max-width: 1240px) 94vw, 1180px" width="1280" height="760" loading="lazy" alt="The built-in reader showing chapter 1 of The Hound of the Baskervilles in light text on a dark page. Along the top are a box with the chapter number and buttons for the chapter, text size, column width, theme and scrolling. At the bottom are the chapter number and buttons to leave full screen and close.">
       </picture>
       <figcaption>The built-in reader in its Night theme.</figcaption>
     </figure>
@@ -132,6 +132,14 @@
     </ul>
     <dl>
       <div>
+        <dt>The next chapter is already there</dt>
+        <dd>While you read one chapter, the reader loads the one after it. Press Next and it opens at once. Your progress moves only when you go there. New in 3.1.</dd>
+      </div>
+      <div>
+        <dt>Go straight to chapter 412</dt>
+        <dd>Type a number in the box at the top and press Enter. One button takes you back to where you were. New in 3.1.</dd>
+      </div>
+      <div>
         <dt>Your progress moves as you read</dt>
         <dd>Going on to the next chapter updates your place in the library. Look back at an old chapter, or ahead, and your progress stays where it was until you say otherwise.</dd>
       </div>
@@ -145,7 +153,7 @@
       </div>
       <div>
         <dt>Hands on the keyboard</dt>
-        <dd><kbd>Alt</kbd> + <kbd>←</kbd> and <kbd>Alt</kbd> + <kbd>→</kbd> change the chapter. <kbd>Ctrl</kbd> + <kbd>−</kbd> and <kbd>Ctrl</kbd> + <kbd>=</kbd> change the text size.</dd>
+        <dd><kbd>Alt</kbd> + <kbd>←</kbd> and <kbd>Alt</kbd> + <kbd>→</kbd> change the chapter. <kbd>Ctrl</kbd> + <kbd>−</kbd> and <kbd>Ctrl</kbd> + <kbd>=</kbd> change the text size. <kbd>Ctrl</kbd> + <kbd>G</kbd> is for typing a chapter number, and <kbd>F11</kbd> turns full screen on or off.</dd>
       </div>
       <div>
         <dt>The site’s own page is one click away</dt>
@@ -153,7 +161,7 @@
       </div>
       <div>
         <dt>Which novels it opens</dt>
-        <dd>Novelfire, NovelPhoenix and FreeWebNovel open straight at your chapter. On Wuxiaworld and Flame Comics you pick the chapter the first time. It doesn’t open manga.</dd>
+        <dd>Novels from every site in the list below. They open at the chapter you’re on. It doesn’t open manga.</dd>
       </div>
     </dl>
   </div>
@@ -162,7 +170,7 @@
 <section class="sites" id="sites">
   <div class="wrap">
     <h2>Where it can follow you</h2>
-    <p class="intro">On all six sites the extension records the chapter you’re on, and the app checks for new ones by itself.</p>
+    <p class="intro">On all eight sites the extension records the chapter you’re on, and the app checks for new ones by itself.</p>
     <table>
       <thead><tr><th scope="col">Site</th><th scope="col">What you read there</th><th scope="col">Knows every chapter</th><th scope="col">Imports the site’s own list</th></tr></thead>
       <tbody>
@@ -170,6 +178,8 @@
         <tr><th scope="row">NovelPhoenix</th><td>Novels</td><td>Yes</td><td>Yes</td></tr>
         <tr><th scope="row">Wuxiaworld</th><td>Novels</td><td>Yes</td><td>The site has no export</td></tr>
         <tr><th scope="row">FreeWebNovel</th><td>Novels</td><td>Yes</td><td>The site has no export</td></tr>
+        <tr><th scope="row">MVLEMPYR</th><td>Novels</td><td>Yes</td><td>Not known</td></tr>
+        <tr><th scope="row">NovelHall</th><td>Novels</td><td>Yes</td><td>Not known</td></tr>
         <tr><th scope="row">Flame Comics</th><td>Novels and manga</td><td>Yes</td><td>Not known</td></tr>
         <tr><th scope="row">MangaFire</th><td>Manga</td><td>Latest chapter only</td><td>Yes</td></tr>
       </tbody>
@@ -223,7 +233,7 @@
     </details>
     <details>
       <summary>Does it download chapters?</summary>
-      <p>No. The reader opens the chapter’s page from the site and shows you its text, so you need to be online. It doesn’t unlock paid chapters.</p>
+      <p>No. The reader opens the chapter’s page from the site and shows you its text, and gets the next one ready while you read. Nothing is saved for later, so you need to be online. It doesn’t unlock paid chapters.</p>
     </details>
     <details>
       <summary>Is there a Mac, Linux or phone version?</summary>

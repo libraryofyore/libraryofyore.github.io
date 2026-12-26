@@ -12,7 +12,7 @@ Looking for the app itself? Get it from the [latest release](https://github.com/
 
 - A small demo: turn a chapter and watch the library card keep up
 - A look at the real app
-- The built-in reader, with a picture, its themes and shortcuts
+- The built-in reader, with a picture, its themes and shortcuts, and how it loads the next chapter ahead
 - What it does, and which reading sites it supports
 - Setup steps for the app and the browser extension
 - Answers to common questions
@@ -41,7 +41,7 @@ Then go to http://localhost:8000.
 
 ## Update it
 
-- **New app version:** the download buttons always follow the newest release, so they need no change. The version number updates itself when GitHub answers. It's still worth editing the `3.0.0` in `index.html`, which shows when GitHub doesn't.
+- **New app version:** the download buttons always follow the newest release, so they need no change. The version number updates itself when GitHub answers. It's still worth editing the `3.1.0` in `index.html`, which shows when GitHub doesn't.
 - **Release file names:** keep them as `LibraryOfYore.exe`, `LibraryOfYore_Setup.exe` and `Library.of.Yore.Browser.Extension.zip`. If they change, update the download links in `index.html`.
 - **New screenshot:** replace `app.webp`, `app-small.webp` and `app-phone.webp` in `assets/`, keeping the same names and sizes. The reader's pictures are `reader.webp`, `reader-small.webp` and `reader-phone.webp`.
 - **New web address:** change the three `libraryofyore.github.io` links at the top of `index.html`.
